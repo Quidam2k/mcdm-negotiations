@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-A web-based tool for designing and running MCDM-style negotiation encounters in D&D 5.5e. Based on Matt Colville's negotiation rules from Drawsteel, adapted for use in Todd's existing campaigns (Undermountain, Absence of Alternatives, Cloudfang Keep).
+A web-based tool for designing and running MCDM-style negotiation encounters in D&D 5.5e. Based on Matt Colville's negotiation rules from Drawsteel, adapted for use in the author's existing campaigns (Undermountain, Absence of Alternatives, Cloudfang Keep).
 
 Two main functions:
 1. **Live Dashboard** — A browser-based "game board" the DM keeps open during play to track a negotiation encounter in real time (interest, patience, motivations, pitfalls, argument outcomes)
@@ -201,7 +201,7 @@ mcdm_negotiations/
 
 Open `index.html` directly in a browser (file:// works fine), or serve it:
 ```bash
-cd "Q:/DnD/mcdm_negotiations"
+cd path/to/mcdm_negotiations
 python -m http.server 8089
 # then open http://localhost:8089
 ```
@@ -215,4 +215,4 @@ python -m http.server 8089
 
 ## Relationship to Parent Project
 
-This lives under `Q:\DnD\mcdm_negotiations\` within the larger D&D workspace (`Q:\DnD\`). Campaign context files for designing negotiations live in the parent project's campaign folders (see parent CLAUDE.md for paths). When designing a negotiation for a specific campaign, read the relevant campaign context and character context files from the parent directory.
+This project sits inside a larger D&D workspace. Campaign context files for designing negotiations live in the parent project's campaign folders. When designing a negotiation for a specific campaign, read the relevant campaign context and character context files from the parent directory.
