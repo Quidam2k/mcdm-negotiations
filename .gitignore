@@ -6,3 +6,6 @@ reference/
 
 # Private, party-specific encounter (names real PCs) - local only, never publish
 encounters/vampire_lair_portal.js
+
+# Private, party-specific encounter (names real PCs) - local only, never publish
+encounters/wands_light_project.js
